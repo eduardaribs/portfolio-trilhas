@@ -465,3 +465,21 @@ a:focus-visible {
     }
 
 }
+
+/* Apresentação profissional */
+
+.about-text h2 {
+    font-size: 21px;
+    color: var(--primary-dark);
+    margin: 24px 0 14px;
+}
+
+.about-text p {
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+.about-text .skills {
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
